@@ -1,0 +1,1 @@
+# Forecast-of-Gold-Prices-Chinese-and-U.S.-Equity-Markets-and-Futures-Markets
